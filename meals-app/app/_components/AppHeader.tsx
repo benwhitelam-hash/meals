@@ -25,6 +25,7 @@ const PERSONAL_APPS: PersonalApp[] = [
   { key: 'meals', name: 'Meals', href: 'https://meals.pinkcrocodile.dev', status: 'live', icon: '🍳' },
   { key: 'tv', name: 'TV', href: 'https://tv.pinkcrocodile.dev', status: 'live', icon: '📺' },
   { key: 'climate', name: 'Climate', href: 'https://climate.pinkcrocodile.dev', status: 'live', icon: '🌡️' },
+  { key: 'firstyear', name: 'First year', href: 'https://firstyear.pinkcrocodile.dev', status: 'live', icon: '🍼' },
   { key: 'books', name: 'Books', href: '#', status: 'soon', icon: '📚' },
   { key: 'budget', name: 'Budget', href: '#', status: 'soon', icon: '💰' },
 ];
