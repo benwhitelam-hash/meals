@@ -153,17 +153,6 @@ export function AppHeader({
               </span>
               <span className="apps-menu-name">Suggest a feature</span>
             </Link>
-            <a
-              href="https://pinkcrocodile.dev"
-              className="apps-menu-item apps-menu-foot"
-              role="menuitem"
-              onClick={() => setAppsOpen(false)}
-            >
-              <span className="apps-menu-icon" aria-hidden="true">
-                🏡
-              </span>
-              <span className="apps-menu-name">pinkcrocodile.dev</span>
-            </a>
           </div>
         )}
       </div>
